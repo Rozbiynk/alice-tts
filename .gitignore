@@ -1,0 +1,8 @@
+models/
+__pycache__/
+.venv/
+*.pt
+*.onnx
+*.wav
+*.pyc
+.env

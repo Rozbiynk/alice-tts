@@ -1,0 +1,5 @@
+numpy>=2.0
+num2words>=0.5.14
+piper-tts>=1.2
+scipy>=1.11
+torch>=2.1
